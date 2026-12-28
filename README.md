@@ -11,6 +11,12 @@ Calculadora para empresas brasileiras que usam a API do WhatsApp estimarem quant
 
 **Acesse:** https://calculadora-whastapp.vercel.app
 
+## Veja funcionando
+
+Arrastando os volumes de atendimento, Meta Business Agent, marketing e anúncios: as três faturas (hoje, ago–set e a partir de outubro) e o detalhamento por categoria são recalculados na hora.
+
+![Simulação ao vivo: sliders mudando os volumes e a fatura recalculando](docs/images/gifs/simulacao.gif)
+
 ## O que muda em 2026
 
 O simulador segue o calendário publicado pela Meta:
